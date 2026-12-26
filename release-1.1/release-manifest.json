@@ -1,0 +1,23 @@
+{
+  "canonical_sha256": "697dc211fa1300aae32b80f312fda69db8bb49b6ecf2e4198d9c750bdf74d079",
+  "counts": {
+    "dictionaries": 1,
+    "measured_items": 905,
+    "parameters": 1632,
+    "sections": 59,
+    "subsections": 206
+  },
+  "edition": "1.1",
+  "files": [
+    "CMM-1.1.json",
+    "schemas/CMM-1.1.schema.json"
+  ],
+  "release_date": "2026-12-26",
+  "status": "published",
+  "validation": {
+    "change_set_checks": "passed",
+    "quantity_boundaries": "not yet checked on live projects",
+    "schema": "passed",
+    "worked_examples": "not run for this edition"
+  }
+}

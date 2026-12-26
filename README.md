@@ -10,29 +10,29 @@ CMM is a rate-free method of measurement for construction. It gives people and s
 
 CMM stops at the measured item. It does not contain construction methods, labour gangs, resources, productivity, prices or regional rates.
 
-## Current release: Edition 1.0
+## Current release: Edition 1.1
 
-The `release/` directory contains CMM Edition 1.0, the single final release: 59 work sections, 203 work subsections and 813 measured-item records, including three retired items kept for reference.
+The `release-1.1/` directory contains CMM Edition 1.1: 59 work sections, 206 work subsections and 905 measured-item records, including nine retired items kept for reference. Edition 1.0 remains available in `release/`.
 
-- `CMM-1.0.json` — the canonical machine-readable standard;
-- `schemas/CMM-1.0.schema.json` — its validation schema;
+- `CMM-1.1.json` — the canonical machine-readable standard;
+- `schemas/CMM-1.1.schema.json` — its validation schema;
 - `release-manifest.json` — release identity, counts, checksums and validation status; and
 - `SHA256SUMS` — the checksum register for every release file.
 
-The canonical CMM Edition 1.0 SHA-256 is:
+The canonical CMM Edition 1.1 SHA-256 is:
 
 ```text
-88beafdd18fb62f7d5d96a15bb945b7d24c6c7801f2ec9f8358f5ed81fddcc89
+697dc211fa1300aae32b80f312fda69db8bb49b6ecf2e4198d9c750bdf74d079
 ```
 
 Always identify CMM by edition and canonical SHA-256 together: a copy with a different checksum is not this release.
 
-Items 60.C.1–60.C.3 are retired but remain readable so older references can be reviewed. Their successors use different measurement bases: re-measure the work rather than converting an old quantity. Worked examples pass; quantity boundaries remain under observation in live use.
+Items 60.C.1–60.C.3 are retired but remain readable so older references can be reviewed. Their successors use different measurement bases: re-measure the work rather than converting an old quantity. Edition 1.1 also retires items 01.F.1, 01.F.2, 01.F.7, 01.F.8, 01.F.9 and 01.H.4; re-measure that work under their successors rather than converting an old quantity. Edition 1.1 makes one change of measurement: reveals are no longer added to cavity forming, wall ties or insulation (14.A.3 to 14.A.5 and 47.A.1 to 47.A.3), so re-measure that work rather than converting an Edition 1.0 quantity. Worked examples have not been run for this edition; quantity boundaries are not yet checked on live projects.
 
 Verify the release after downloading it:
 
 ```bash
-cd release
+cd release-1.1
 sha256sum -c SHA256SUMS
 ```
 
@@ -40,7 +40,7 @@ The uploaded release files are checked against the tagged package and digitally
 attested by GitHub Actions. Verify a downloaded canonical file with:
 
 ```bash
-gh attestation verify CMM-1.0.json --repo blackbox35468/contech-method-of-measurement --signer-workflow blackbox35468/contech-method-of-measurement/.github/workflows/attest-cmm-release.yml
+gh attestation verify CMM-1.1.json --repo blackbox35468/contech-method-of-measurement --signer-workflow blackbox35468/contech-method-of-measurement/.github/workflows/attest-cmm-release.yml
 ```
 
 An attestation proves which workflow supplied the bytes; it does not certify
@@ -48,20 +48,20 @@ that every measurement rule is correct.
 
 ## Using CMM
 
-Construction professionals can read the item names and measurement rules directly. Software can validate the same release against the supplied schema. The ContechCost CMM Reader provides read-only MCP access to the released information for authorised AI clients.
+Construction professionals can read the item names and measurement rules directly. Software can validate the same release against the supplied schema.
 
 Always retain the edition and canonical checksum with any copied or transformed CMM data. Mark changes clearly rather than presenting an adaptation as the unchanged CMM release.
 
 ## Licence and attribution
 
-Contech Method of Measurement (CMM), Edition 1.0, © 2026 CONTECH GROUP PTY LTD.
+Contech Method of Measurement (CMM), Edition 1.1, © 2026 CONTECH GROUP PTY LTD.
 
 Licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE`](LICENSE) for the full legal text.
 
 Suggested attribution:
 
 ```text
-Contech Method of Measurement (CMM), Edition 1.0, © 2026 CONTECH GROUP PTY LTD, licensed CC BY 4.0.
+Contech Method of Measurement (CMM), Edition 1.1, © 2026 CONTECH GROUP PTY LTD, licensed CC BY 4.0.
 ```
 
 ## Corrections and proposals
